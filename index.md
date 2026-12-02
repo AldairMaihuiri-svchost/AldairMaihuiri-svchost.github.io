@@ -8,7 +8,7 @@ author: Aldair Maihuiri
 
 **Malware analysis · Reverse engineering · Detection engineering**
 
-Systems Engineering student (3rd cycle) · Lima, Peru 
+Systems Engineering student · Lima, Peru 
 
 “Un día no muy lejano Criptofuscaré el sol para causar un eclipse”
 — Epigraph from my book in progress.
