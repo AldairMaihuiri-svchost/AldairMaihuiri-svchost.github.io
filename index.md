@@ -9,6 +9,7 @@ author: Aldair Maihuiri
 **Malware analysis · Reverse engineering · Detection engineering**
 
 Systems Engineering student · Lima, Peru 
+
 "Desde los profundos murmullos que carcomen el óxido"
 
 “Un día no muy lejano Criptofuscaré el sol para causar un eclipse”
