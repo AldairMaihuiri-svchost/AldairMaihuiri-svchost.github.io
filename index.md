@@ -11,8 +11,11 @@ author: Aldair Maihuiri
 Systems Engineering student · Lima, Peru 
 
 “Un día no muy lejano Criptofuscaré el sol para causar un eclipse”
+
 "I am the light speaking of darkness"
+
 "I am Manifest"
+
 — Epigraph from my book in progress.
 
 **Looking for:** remote junior roles in malware analysis, reverse engineering, detection engineering, or programming (C / C++ / Rust).
