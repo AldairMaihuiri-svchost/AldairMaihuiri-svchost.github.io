@@ -16,7 +16,7 @@ Systems Engineering student · Lima, Peru
 
 "I am the light speaking of darkness"
 
-"I am Manifest"
+"I am a Manifest"
 
 — Epigraph from my book in progress.
 
